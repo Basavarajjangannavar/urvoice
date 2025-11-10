@@ -1,0 +1,19 @@
+/*
+com.baja.urvoice
+├── data
+│   ├── di/
+│   ├── model/
+│   ├── repository/
+│   └── source/
+│       ├── local/
+│       └── remote/
+├── domain
+│   ├── model/
+│   ├── repository/
+│   └── usecase/
+│
+└── presentation (or ui)
+    ├── viewmodel/
+    └── view/
+        └── components/
+*/
